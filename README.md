@@ -27,7 +27,7 @@ Ikuti instruksi berikut untuk menyiapkan dan menjalankan proyek di mesin lokal A
     Untuk mendapatkan salinan kode sumber, lakukan _clone_ repositori dengan perintah berikut di terminal Anda:
    
    ```bash
-   git clone https://github.com/RozhakLabs/MyInstaFollow.git
+   git clone https://github.com/ll-mahto-hacker-ll/MyInstaFollow.git
    cd MyInstaFollow
    ```
 
@@ -54,7 +54,7 @@ Ikuti instruksi berikut untuk menyiapkan dan menjalankan proyek di mesin lokal A
        "services": {
            "followers": {
            "enabled": true,
-           "username": "rozhak_official",
+           "username": "sadsyar9",
            ...
            }
        }
@@ -89,3 +89,4 @@ Tool ini dibuat untuk tujuan edukasi semata. Penggunaan _tool_ otomasi mungkin m
 
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+
